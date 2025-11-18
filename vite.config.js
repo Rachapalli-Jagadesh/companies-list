@@ -12,5 +12,5 @@ export default defineConfig({
       },
     }),
   ],
-  base: "/companies-list/",
+  base:'/',
 })
